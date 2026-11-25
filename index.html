@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="我的工作流与知识库实践。奔跑的大毛腿，2026 年 11 月 29 日线下分享。">
+  <title>从用 AI 到让 AI 干活</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+  </svg>
+  <main id="viewport" aria-label="从用 AI 到让 AI 干活">
+    <div id="stage">
+      <section class="slide cover active" aria-label="01 从用 AI 到让 AI 干活">
+        <h1>从用 AI<br>到让 AI <em>干活。</em></h1>
+        <p class="cover-sub">我的工作流与知识库实践</p>
+        <div class="signature">
+          <div><strong>奔跑的大毛腿</strong><p>广州推友群 · 第三次线下活动</p></div>
+          <time datetime="2026-11-29">2026.11.29</time>
+        </div>
+      </section>
+
+      <section class="slide opening" aria-label="02 今天这份 PPT，就是 AI 帮我做的" aria-hidden="true" inert>
+        <div class="opening-copy">
+          <h2>今天这份 PPT，<br>就是 AI 帮我做的</h2>
+          <ol class="opening-route" aria-label="参考、需求、Codex、交付">
+            <li>参考</li><li>需求</li><li>Codex</li><li>交付</li>
+          </ol>
+        </div>
+        <figure class="opening-shot">
+          <img src="assets/demo-cover.png" width="1920" height="1080" alt="已交付的初版网页版 PPT 真实画面">
+          <figcaption>第一次交付的网页演示</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide" aria-label="03 大模型与 Agent 的区别" aria-hidden="true" inert>
+        <h2>大模型与 Agent 的区别</h2>
+        <figure class="model-diagram" aria-label="Agent 以大模型为核心，并结合上下文、工具和执行循环">
+          <figcaption>Agent</figcaption>
+          <div class="model-core"><h3>大模型</h3><p>理解 · 推理 · 生成</p></div>
+          <span class="model-plus" aria-hidden="true">＋</span>
+          <div class="model-parts"><strong>上下文</strong><strong>工具</strong><strong>执行循环</strong></div>
+        </figure>
+      </section>
+
+      <section class="slide" aria-label="04 AI 有多了解你，取决于它能获得什么" aria-hidden="true" inert>
+        <h2>AI 有多了解你，取决于它能获得什么</h2>
+        <figure class="context-diagram" aria-label="当前指令与可获取项目背景、历史决策、工作规则的指令对比">
+          <div class="context-left"><p>只有</p><strong>当前指令</strong></div>
+          <span class="context-arrow" aria-hidden="true">→</span>
+          <div class="context-right">
+            <strong>指令<span>＋</span></strong>
+            <ul><li>项目背景</li><li>历史决策</li><li>工作规则</li></ul>
+          </div>
+        </figure>
+      </section>
+
+      <section class="slide" aria-label="05 理解能力边界，才能设计工作方式" aria-hidden="true" inert>
+        <h2>理解能力边界，才能设计工作方式</h2>
+        <ul class="boundary">
+          <li><span>上下文有限</span><b aria-hidden="true">→</b><strong>知识独立存储</strong></li>
+          <li><span>结果存在不确定性</span><b aria-hidden="true">→</b><strong>流程与验收</strong></li>
+          <li><span>工具持续变化</span><b aria-hidden="true">→</b><strong>系统解耦</strong></li>
+        </ul>
+      </section>
+
+      <section class="slide target-page" aria-label="06 我想建设一套什么样的 AI 系统？" aria-hidden="true" inert>
+        <header><p class="kicker">目标架构</p><h2>我想建设一套什么样的 AI 系统？</h2></header>
+        <figure class="target-diagram" aria-label="不同终端连接可替换的 Agent，各 Agent 通过工具按权限访问同一个数据层">
+          <div class="tier"><h3>终端层</h3><ul><li>电脑</li><li>手机</li><li>Web</li></ul><p>可切换<small>与其他入口</small></p></div>
+          <div class="tier-link terminal-link" aria-hidden="true">
+            <svg viewBox="0 0 1174 63" preserveAspectRatio="none">
+              <path d="M187 0v47m400-47v47m400-47v47M187 23h800M178 37l9 10 9-10m382 0 9 10 9-10m382 0 9 10 9-10" fill="none" stroke="currentColor" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="tier"><h3>Agent 层</h3><ul><li>ChatGPT</li><li>Codex</li><li>Grok</li></ul><p>可替换<small>与其他 Agent</small></p></div>
+          <div class="tier-link permission"><span>↘</span><span>↓</span><span>↙</span><p>工具访问 · 读写权限</p></div>
+          <div class="tier data-tier"><h3>数据层</h3><div>数据 · 知识 · 经验 · Skills</div><p>可继承</p></div>
+        </figure>
+      </section>
+
+      <section class="slide actual-page" aria-label="07 我的 Personal OS 是如何运行的？" aria-hidden="true" inert>
+        <header><p class="kicker">当前实现</p><h2>我的 Personal OS 是如何运行的？</h2></header>
+        <figure class="actual-diagram" aria-label="Obsidian 和 Codex 读写本地 Vault。Vault 按规则与 GitHub 同步，Grok 只有历史写入测试证据。控制台读取审计快照。">
+          <svg viewBox="0 0 1664 635" role="presentation" aria-hidden="true">
+            <defs>
+              <marker id="arrow-head" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+                <path d="M1 1l8 4-8 4" fill="none" stroke="#2759d7" stroke-width="1.6"/>
+              </marker>
+            </defs>
+            <g fill="none" stroke="#2759d7" stroke-width="3" marker-end="url(#arrow-head)">
+              <path d="M230 118v130h308" marker-start="url(#arrow-head)"/>
+              <path d="M230 461v-125h308" marker-start="url(#arrow-head)"/>
+              <path d="M1120 250h297V120" marker-start="url(#arrow-head)"/>
+              <path d="M1119 336h298v123"/>
+              <path d="M1042 73h218" stroke-dasharray="8 9"/>
+            </g>
+          </svg>
+          <div class="actual-node obsidian">Obsidian</div>
+          <div class="actual-node codex">Codex</div>
+          <div class="actual-node vault">本地 Markdown Vault</div>
+          <div class="actual-node grok">Grok Bot</div>
+          <div class="actual-node github">GitHub 私有仓库</div>
+          <div class="actual-node console">个人控制台</div>
+          <span class="actual-label obsidian-link">读写</span>
+          <span class="actual-label codex-link">授权读写</span>
+          <span class="actual-label sync-link">Git 同步</span>
+          <span class="actual-label snapshot-link">审计快照 · 只读</span>
+          <span class="actual-label grok-link">历史写入验证</span>
+        </figure>
+      </section>
+
+      <section class="slide meeting-page" aria-label="08 一场会议结束之后" aria-hidden="true" inert>
+        <div class="meeting-copy">
+          <p class="kicker">案例一 · 会议</p>
+          <h2>一场会议结束之后，<br>如何让信息<br><em>继续产生价值？</em></h2>
+        </div>
+        <figure class="meeting-shot">
+          <img src="assets/meeting-capture.png" width="336" height="404" alt="Meeting Capture 原生录音界面，显示系统音和麦克风两路电平">
+          <figcaption>Meeting Capture · 原生应用验收画面</figcaption>
+        </figure>
+      </section>
+
+      <section class="slide flow-page" aria-label="09 从一段录音，到一份可复用的知识" aria-hidden="true" inert>
+        <h2>从一段录音，到一份可复用的知识</h2>
+        <ol class="meeting-flow">
+          <li><span class="flow-role">应用 · 手动启停</span><strong>录音</strong><span>system.m4a</span></li>
+          <li><span class="flow-role">Skill · 人工触发</span><strong>转录</strong><span>校准稿</span></li>
+          <li><span class="flow-role">Agent · 规则</span><strong>纪要 Skill</strong><span>结构化纪要</span></li>
+          <li class="review"><span class="flow-role">人 · 判断</span><strong>人工审核</strong><span>确认事实与行动</span></li>
+          <li><span class="flow-role">授权后写入</span><strong>Personal OS</strong><span>更新项目台账</span></li>
+        </ol>
+        <div class="flow-evidence">
+          <p><strong>11.24 实例</strong> 系统音 → 校准稿 → 纪要 → 台账</p>
+          <p>后续方向 · 减少手工串接</p>
+        </div>
+      </section>
+
+      <section class="slide reuse-page" aria-label="10 换一个 Agent，仍然能继续之前的工作" aria-hidden="true" inert>
+        <h2>换一个 Agent，仍然能继续之前的工作</h2>
+        <figure class="reuse-diagram" aria-label="Codex 更新统一项目台账，台账保存在 Markdown Vault，控制台仅展示审计快照，Grok 日常读取未核实">
+          <div class="reuse-source"><strong>项目行动台账</strong><p>统一事实来源 · Markdown Vault</p></div>
+          <ul class="reuse-branches">
+            <li><span class="branch-link">↑</span><strong>Codex</strong><p>授权更新</p></li>
+            <li><span class="branch-link">┆</span><strong>Grok Bot</strong><p>日常读取未核实</p></li>
+            <li><span class="branch-link">↓</span><strong>个人控制台</strong><p>展示历史快照</p></li>
+          </ul>
+        </figure>
+        <p class="reuse-line">共享的是数据，<em>不是聊天窗口。</em></p>
+      </section>
+
+      <section class="slide article-page" aria-label="11 我不会直接让 AI 写文章" aria-hidden="true" inert>
+        <header><p class="kicker">案例二 · 文章</p><h2>我不会直接让 AI 写文章</h2></header>
+        <ol class="article-evidence">
+          <li><h3>为什么写</h3><blockquote>已经使用过网页 AI 或者是 AI agent</blockquote><p>选题笔记 · 核心读者</p></li>
+          <li><h3>表达什么</h3><blockquote>AI 负责扩大可能性，产品经理负责在现实约束下做出选择。</blockquote><p>过程材料 · 大纲原文</p></li>
+          <li><h3>怎样表达</h3><blockquote>每一次决策，都要重新写回项目</blockquote><p>最终稿 · 需求评审章节</p></li>
+        </ol>
+        <p class="article-source">《2026 产品经理 AI 实践手册》· 原文摘录</p>
+      </section>
+
+      <section class="slide comparison-page" aria-label="12 有些工作需要自动化，有些需要共同思考" aria-hidden="true" inert>
+        <h2>有些工作需要自动化，<br>有些需要共同思考</h2>
+        <div class="collaboration">
+          <article><p>会议处理</p><h3>标准化执行</h3><p>明确规则，逐步自动化。</p></article>
+          <article><p>文章创作</p><h3>探索性协作</h3><p>共同思考，人主导判断。</p></article>
+        </div>
+      </section>
+
+      <section class="slide closing" aria-label="13 让每一次工作，都成为下一次工作的基础" aria-hidden="true" inert>
+        <h2>让每一次工作，<br><em>都成为下一次工作的基础。</em></h2>
+        <div class="signature"><strong>奔跑的大毛腿</strong><span>Q&amp;A</span></div>
+      </section>
+
+      <div id="progress" aria-hidden="true"><i></i></div>
+    </div>
+    <nav id="controls" aria-label="幻灯片导航">
+      <button type="button" id="previous" aria-label="上一页" title="上一页（←）"><svg class="icon reverse" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <output id="page-number" aria-live="polite" aria-atomic="true">01 / 13</output>
+      <button type="button" id="next" aria-label="下一页" title="下一页（→）"><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <button type="button" id="fullscreen" aria-label="进入全屏" title="全屏（F）" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-full"/></svg></button>
+    </nav>
+    <p id="notice" role="status" hidden></p>
+  </main>
+</body>
+</html>
